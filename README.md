@@ -9,6 +9,7 @@
 7. Smart Hospital Patient Record Management System.
 8. E-Commerce Product Catalog & Inventory System.
 9. University Students Registration & Course Enrollment System.
+10. Smart File and Folder Management System.
 
 ## Applications- 
 1. Linked List.
