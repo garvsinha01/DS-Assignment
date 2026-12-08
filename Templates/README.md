@@ -1,4 +1,4 @@
-# C++ Templates Examples — Class, Function & Variable Templates
+# C++ Templates Examples - Class, Function & Variable Templates
 
 ## Features
 * **Class Template (`Geek<T>`):** Stores a pair of values of generic type `T` and displays them via `getValues()` (`int` and `double` instances)
