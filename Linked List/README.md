@@ -1,30 +1,13 @@
-# Singly Linked List — Insert at Beginning
+# Singly Linked List — **Insert at Beginning** & Insert at End
 
 ## Features
-* Inserts new integer nodes at the front (`head`) of a singly linked list (`insertatbegin`)
-* Displays all list elements in bracketed format (`printList`)
+* **Insert at Beginning (`insertatbegin`):** Prepends a new integer node at the front (`head`) of the list
+* **Insert at End (`insertatend`):** Traverses to the tail of the list and appends a new node at the end
+* **Display List (`printList`):** Prints all elements in bracketed format
 
 ## Concepts Used
-* **Singly Linked List:** Dynamic nodes (`struct node`) connected via `next` pointers
-* **Dynamic Memory Allocation:** Allocates nodes using `malloc` and updates the `head` pointer
-
-## Sample Output
-```text
-Linked List: 
-[ 100  84  32  29  11 ]
-
----
-
-```markdown
-# Singly Linked List — Insert at Beginning & End
-
-## Features
-* Inserts a node at the start (`insertatbegin`) and appends new nodes at the tail (`insertatend`)
-* Displays all elements in the singly linked list (`printList`)
-
-## Concepts Used
-* **Singly Linked List:** Nodes (`struct node`) traversed sequentially using `next` pointers
-* **Pointer Traversal & `malloc`:** Dynamically allocates nodes with `malloc` and walks to the last node to append at the end
+* **Singly Linked List:** Nodes (`struct node`) linked sequentially via `next` pointers
+* **Pointer Traversal & `malloc`:** Dynamically allocates nodes with `malloc`, updates `head` for front insertion, and walks to `next == NULL` for tail insertion
 
 ## Sample Output
 ```text
